@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2261-k-divisible-elements-subarrays](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2261-k-divisible-elements-subarrays) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2389-longest-subsequence-with-limited-sum) |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2540-minimum-common-value](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2540-minimum-common-value) |
 | [2678-number-of-senior-citizens](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2678-number-of-senior-citizens) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2944-minimum-number-of-coins-for-fruits) |
@@ -431,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2678-number-of-senior-citizens](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2678-number-of-senior-citizens) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Union-Find
@@ -854,6 +856,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/1480-running-sum-of-1d-array) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2389-longest-subsequence-with-limited-sum) |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 ## Quickselect
 |  |
 | ------- |
