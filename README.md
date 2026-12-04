@@ -222,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2540-minimum-common-value](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2540-minimum-common-value) |
+| [3884-first-matching-character-from-both-ends](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
@@ -437,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2678-number-of-senior-citizens](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2678-number-of-senior-citizens) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
+| [3884-first-matching-character-from-both-ends](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/3884-first-matching-character-from-both-ends) |
 ## Union-Find
 |  |
 | ------- |
