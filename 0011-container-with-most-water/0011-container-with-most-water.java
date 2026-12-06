@@ -1,26 +1,17 @@
 class Solution {
     public int maxArea(int[] height) {
-
-        int left = 0;
-        int right = height.length - 1;
-
-        int maxArea = 0;
-
-        while (left < right) {
-
-            int width = right - left;
-            int h = Math.min(height[left], height[right]);
-
-            maxArea = Math.max(maxArea, width * h);
-
-            // Chhoti height wale pointer ko move karo
-            if (height[left] < height[right]) {
-                left++;
-            } else {
-                right--;
-            }
-        }
-
-        return maxArea;
+      int i=0;
+      int j=height.length-1;
+      int maxArea=0;
+      while(i<j){
+int area=(j-i)*Math.min(height[i],height[j]);  
+maxArea=Math.max(maxArea,area);
+if(height[i]<height[j]){
+    i++;
+}else{
+    j--;
+}
+      }
+     return maxArea; 
     }
 }
