@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2389-longest-subsequence-with-limited-sum](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2540-minimum-common-value](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2540-minimum-common-value) |
+| [2653-sliding-subarray-beauty](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2653-sliding-subarray-beauty) |
 | [2678-number-of-senior-citizens](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2678-number-of-senior-citizens) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2944-minimum-number-of-coins-for-fruits) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -373,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2261-k-divisible-elements-subarrays](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2261-k-divisible-elements-subarrays) |
 | [2424-longest-uploaded-prefix](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2424-longest-uploaded-prefix) |
 | [2540-minimum-common-value](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2540-minimum-common-value) |
+| [2653-sliding-subarray-beauty](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2653-sliding-subarray-beauty) |
 ## String
 |  |
 | ------- |
@@ -520,6 +522,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [2653-sliding-subarray-beauty](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/2653-sliding-subarray-beauty) |
 ## Tree
 |  |
 | ------- |
