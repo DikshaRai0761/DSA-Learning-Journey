@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0191-number-of-1-bits) |
@@ -745,6 +747,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0079-word-search) |
 | [0095-unique-binary-search-trees-ii](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0095-unique-binary-search-trees-ii) |
 | [0131-palindrome-partitioning](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0131-palindrome-partitioning) |
