@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0054-spiral-matrix) |
+| [0056-merge-intervals](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0078-subsets) |
@@ -471,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0169-majority-element) |
@@ -1030,4 +1032,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0881-boats-to-save-people) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
