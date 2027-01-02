@@ -239,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0611-valid-triangle-number](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0611-valid-triangle-number) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0658-find-k-closest-elements](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0658-find-k-closest-elements) |
+| [0763-partition-labels](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0763-partition-labels) |
 | [0876-middle-of-the-linked-list](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0881-boats-to-save-people) |
 | [0962-maximum-width-ramp](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0962-maximum-width-ramp) |
@@ -390,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0621-task-scheduler) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0705-design-hashset](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0705-design-hashset) |
+| [0763-partition-labels](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0763-partition-labels) |
 | [0771-jewels-and-stones](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0771-jewels-and-stones) |
 | [0820-short-encoding-of-words](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0820-short-encoding-of-words) |
 | [0846-hand-of-straights](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0846-hand-of-straights) |
@@ -454,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0678-valid-parenthesis-string) |
+| [0763-partition-labels](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0763-partition-labels) |
 | [0771-jewels-and-stones](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0771-jewels-and-stones) |
 | [0784-letter-case-permutation](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0784-letter-case-permutation) |
 | [0820-short-encoding-of-words](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0820-short-encoding-of-words) |
@@ -769,6 +772,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0611-valid-triangle-number](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0621-task-scheduler) |
 | [0678-valid-parenthesis-string](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0678-valid-parenthesis-string) |
+| [0763-partition-labels](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0763-partition-labels) |
 | [0846-hand-of-straights](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/DikshaRai0761/DSA-Learning-Journey/tree/master/0881-boats-to-save-people) |
